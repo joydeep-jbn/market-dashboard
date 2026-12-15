@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetched_at": "2026-12-14T16:58:42.427777",
+    "fetched_at": "2026-12-15T21:19:43.253583",
     "source": "NSE + Yahoo Finance + Screener.in + Trendlyne",
     "version": "v2",
     "is_live": true
@@ -11,15 +11,15 @@
     "dd_52w_pct": 1.67,
     "vix": 14.97,
     "dist_200dma_pct": 8.01,
-    "pe_ratio": 27.92,
+    "pe_ratio": 27.89,
     "pe_10y_avg": 22.5,
-    "pe_vs_avg_pct": 24.1
+    "pe_vs_avg_pct": 24.0
   },
   "breadth": {
     "ad_ratio": null,
     "advances": null,
     "declines": null,
-    "pct_above_50dma": 89.7,
+    "pct_above_50dma": 0.0,
     "new_52w_highs": null,
     "new_52w_lows": null,
     "momentum_gap_50dma": 6.92,
@@ -43,18 +43,18 @@
       "dma50": 70840.68
     },
     "smallcap250": {
-      "level": 19834.55,
-      "dd_ath_pct": 0.62,
-      "dd_52w_pct": 0.62,
+      "level": 19825.35,
+      "dd_ath_pct": 0.75,
+      "dd_52w_pct": 0.75,
       "dma200": null,
       "dma50": null
     }
   },
   "macro": {
-    "brent_usd": 85.12,
-    "us10y_yield": 4.86,
-    "dxy": 105.87,
-    "usdinr": 92.15,
+    "brent_usd": 81.73,
+    "us10y_yield": 4.84,
+    "dxy": 105.75,
+    "usdinr": 91.98,
     "fii_today_cr": null,
     "dii_today_cr": null,
     "fii_30d_cr": null,
@@ -66,7 +66,7 @@
     "higher_low": true,
     "vix_trend": "Flat",
     "vix_peak": 17.7,
-    "rsi_weekly": 65.7,
+    "rsi_weekly": 70.9,
     "breadth_up_days": 0.4
   }
 }
