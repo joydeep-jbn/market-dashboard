@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetched_at": "2026-12-25T08:41:49.802102",
+    "fetched_at": "2026-12-25T16:00:11.542581",
     "source": "NSE + Yahoo Finance + Screener.in + Trendlyne",
     "version": "v2",
     "is_live": true
@@ -11,9 +11,9 @@
     "dd_52w_pct": 4.14,
     "vix": 12.66,
     "dist_200dma_pct": 5.26,
-    "pe_ratio": 27.28,
+    "pe_ratio": 27.31,
     "pe_10y_avg": 22.5,
-    "pe_vs_avg_pct": 21.2
+    "pe_vs_avg_pct": 21.4
   },
   "breadth": {
     "ad_ratio": null,
