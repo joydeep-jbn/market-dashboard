@@ -1,72 +1,72 @@
 {
   "meta": {
-    "fetched_at": "2026-12-29T17:20:10.594282",
+    "fetched_at": "2026-12-30T09:03:23.562550",
     "source": "NSE + Yahoo Finance + Screener.in + Trendlyne",
     "version": "v2",
     "is_live": true
   },
   "stress": {
-    "nifty_level": 25274.85,
-    "dd_ath_pct": 4.16,
-    "dd_52w_pct": 4.16,
-    "vix": 13.1,
-    "dist_200dma_pct": 5.21,
-    "pe_ratio": 27.31,
+    "nifty_level": 25129.0,
+    "dd_ath_pct": 4.72,
+    "dd_52w_pct": 4.72,
+    "vix": 13.38,
+    "dist_200dma_pct": 4.59,
+    "pe_ratio": 27.21,
     "pe_10y_avg": 22.5,
-    "pe_vs_avg_pct": 21.4
+    "pe_vs_avg_pct": 20.9
   },
   "breadth": {
     "ad_ratio": null,
     "advances": null,
     "declines": null,
-    "pct_above_50dma": 61.5,
+    "pct_above_50dma": 56.4,
     "new_52w_highs": null,
     "new_52w_lows": null,
-    "momentum_gap_50dma": 1.7,
+    "momentum_gap_50dma": 0.94,
     "pcr": null,
     "max_pain": null,
     "options_expiry": null
   },
   "structure": {
     "nifty50": {
-      "level": 25274.85,
-      "dd_ath_pct": 4.16,
-      "dd_52w_pct": 4.16,
-      "dma200": 24023.83,
-      "dma50": 24852.74
+      "level": 25129.0,
+      "dd_ath_pct": 4.72,
+      "dd_52w_pct": 4.72,
+      "dma200": 24027.22,
+      "dma50": 24895.38
     },
     "midcap150": {
-      "level": 71583.45,
-      "dd_ath_pct": 8.13,
-      "dd_52w_pct": 4.56,
-      "dma200": 70703.54,
-      "dma50": 71518.05
+      "level": 70887.35,
+      "dd_ath_pct": 9.02,
+      "dd_52w_pct": 5.48,
+      "dma200": 70720.6,
+      "dma50": 71562.37
     },
     "smallcap250": {
-      "level": 19640.45,
-      "dd_ath_pct": 0.76,
-      "dd_52w_pct": 0.76,
+      "level": 19313.5,
+      "dd_ath_pct": 2.17,
+      "dd_52w_pct": 2.17,
       "dma200": null,
       "dma50": null
     }
   },
   "macro": {
-    "brent_usd": 87.67,
+    "brent_usd": 86.32,
     "us10y_yield": 5.06,
-    "dxy": 106.69,
-    "usdinr": 93.57,
+    "dxy": 106.86,
+    "usdinr": 93.73,
     "fii_today_cr": null,
     "dii_today_cr": null,
     "fii_30d_cr": null,
     "eps_trend": "Stable"
   },
   "recovery": {
-    "recent_low": 25274.85,
+    "recent_low": 25122.2,
     "rally_from_low_pct": -0.0,
     "higher_low": false,
     "vix_trend": "Flat",
     "vix_peak": 16.16,
-    "rsi_weekly": 66.8,
+    "rsi_weekly": 65.3,
     "breadth_up_days": 0.0
   }
 }
