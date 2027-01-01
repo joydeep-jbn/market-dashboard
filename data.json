@@ -1,19 +1,19 @@
 {
   "meta": {
-    "fetched_at": "2027-01-01T09:25:58.107418",
+    "fetched_at": "2027-01-01T17:39:24.774382",
     "source": "NSE + Yahoo Finance + Screener.in + Trendlyne",
     "version": "v2",
     "is_live": true
   },
   "stress": {
-    "nifty_level": 25294.65,
-    "dd_ath_pct": 4.09,
-    "dd_52w_pct": 4.09,
-    "vix": 13.28,
-    "dist_200dma_pct": 5.23,
-    "pe_ratio": 27.34,
+    "nifty_level": 25275.5,
+    "dd_ath_pct": 4.16,
+    "dd_52w_pct": 4.16,
+    "vix": 13.36,
+    "dist_200dma_pct": 5.15,
+    "pe_ratio": 27.4,
     "pe_10y_avg": 22.5,
-    "pe_vs_avg_pct": 21.5
+    "pe_vs_avg_pct": 21.8
   },
   "breadth": {
     "ad_ratio": null,
@@ -22,30 +22,30 @@
     "pct_above_50dma": 51.3,
     "new_52w_highs": null,
     "new_52w_lows": null,
-    "momentum_gap_50dma": 1.24,
+    "momentum_gap_50dma": 1.16,
     "pcr": null,
     "max_pain": null,
     "options_expiry": null
   },
   "structure": {
     "nifty50": {
-      "level": 25294.65,
-      "dd_ath_pct": 4.09,
-      "dd_52w_pct": 4.09,
-      "dma200": 24038.54,
-      "dma50": 24985.76
+      "level": 25275.5,
+      "dd_ath_pct": 4.16,
+      "dd_52w_pct": 4.16,
+      "dma200": 24038.45,
+      "dma50": 24985.38
     },
     "midcap150": {
-      "level": 71463.4,
-      "dd_ath_pct": 8.28,
-      "dd_52w_pct": 4.72,
-      "dma200": 70769.44,
-      "dma50": 71670.01
+      "level": 71401.9,
+      "dd_ath_pct": 8.36,
+      "dd_52w_pct": 4.8,
+      "dma200": 70769.13,
+      "dma50": 71668.78
     },
     "smallcap250": {
-      "level": 19366.05,
-      "dd_ath_pct": 0.13,
-      "dd_52w_pct": 0.13,
+      "level": 19336.9,
+      "dd_ath_pct": 0.28,
+      "dd_52w_pct": 0.28,
       "dma200": null,
       "dma50": null
     }
@@ -54,7 +54,7 @@
     "brent_usd": null,
     "us10y_yield": 5.2,
     "dxy": 107.44,
-    "usdinr": 93.62,
+    "usdinr": 93.56,
     "fii_today_cr": null,
     "dii_today_cr": null,
     "fii_30d_cr": null,
@@ -62,11 +62,11 @@
   },
   "recovery": {
     "recent_low": 25078.65,
-    "rally_from_low_pct": 0.87,
+    "rally_from_low_pct": 0.78,
     "higher_low": false,
     "vix_trend": "Flat",
     "vix_peak": 16.1,
-    "rsi_weekly": 76.5,
+    "rsi_weekly": 76.4,
     "breadth_up_days": 0.2
   }
 }
